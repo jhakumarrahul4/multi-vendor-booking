@@ -1,0 +1,3 @@
+-- Run schema.sql first, then start the server.
+-- Register via the signup page, then promote to admin with this query:
+-- UPDATE users SET role_id = 1 WHERE email = 'your@email.com';

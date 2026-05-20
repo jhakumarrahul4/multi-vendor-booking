@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Slot – BookIt</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/booking.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="/index.html" class="logo">📅 BookIt</a>
+      <nav><a href="/index.html">Marketplace</a></nav>
+    </div>
+  </header>
+
+  <main class="container booking-page">
+    <a href="javascript:history.back()" style="font-size:13px;color:#6B7280">← Back</a>
+    <br><br>
+
+    <div class="vendor-info-bar">
+      <div>
+        <h2 id="vendorName">Loading...</h2>
+        <p class="meta" id="vendorCity"></p>
+      </div>
+      <div class="service-info" id="serviceInfo"></div>
+    </div>
+
+    <div class="date-picker-section">
+      <label>Select Date</label>
+      <input type="date" id="dateInput">
+    </div>
+
+    <div id="slotsSection" style="display:none">
+      <div class="slots-section">
+        <h3>Available Slots</h3>
+        <div class="slots-grid" id="slotsGrid"></div>
+      </div>
+      <div class="booking-confirm" id="confirmSection">
+        <h3>Confirm Your Booking</h3>
+        <p>Selected time: <strong id="selectedTime"></strong></p>
+        <button class="btn btn-primary" id="confirmBtn">Confirm Booking</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/booking.js"></script>
+  <script>
+    document.getElementById('dateInput').min = new Date().toISOString().split('T')[0];
+  </script>
+</body>
+</html>

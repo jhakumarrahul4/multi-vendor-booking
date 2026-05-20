@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookIt – Find & Book Services</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/marketplace.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="/index.html" class="logo">📅 BookIt</a>
+      <nav id="navLinks"></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="marketplace-hero">
+      <h1 class="page-title">Find & Book Services</h1>
+      <p class="page-sub">Browse gyms, salons, clinics, tutors and more.</p>
+      <div class="filters">
+        <input type="text" id="cityFilter" placeholder="Filter by city...">
+        <select id="categoryFilter">
+          <option value="">All Categories</option>
+          <option value="Gym">Gym</option>
+          <option value="Salon">Salon</option>
+          <option value="Clinic">Clinic</option>
+          <option value="Tutor">Tutor</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+    </div>
+    <div class="vendor-grid" id="vendorGrid"></div>
+  </main>
+
+  <script src="/js/marketplace.js"></script>
+</body>
+</html>

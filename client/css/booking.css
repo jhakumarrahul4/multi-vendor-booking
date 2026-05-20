@@ -1,0 +1,58 @@
+.booking-page { padding: 28px 0; }
+
+.vendor-info-bar {
+  background: #fff;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.vendor-info-bar h2 { font-size: 18px; font-weight: 600; }
+.vendor-info-bar .meta { color: #6B7280; font-size: 13px; margin-top: 3px; }
+.service-info { background: #EEF2FF; border-radius: 8px; padding: 8px 14px; font-size: 13px; color: #4F46E5; }
+
+.date-picker-section { margin-bottom: 22px; }
+.date-picker-section label { font-size: 14px; font-weight: 500; display: block; margin-bottom: 8px; }
+.date-picker-section input[type="date"] {
+  padding: 8px 12px; border: 1px solid #D1D5DB; border-radius: 8px; font-size: 14px; outline: none;
+}
+.date-picker-section input[type="date"]:focus { border-color: #4F46E5; }
+
+.slots-section h3 { font-size: 15px; font-weight: 500; margin-bottom: 12px; }
+
+.slots-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.slot-card {
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.12s;
+}
+.slot-card.available { background: #D1FAE5; color: #065F46; border-color: #6EE7B7; }
+.slot-card.available:hover { background: #A7F3D0; }
+.slot-card.booked    { background: #FEE2E2; color: #991B1B; border-color: #FCA5A5; cursor: not-allowed; }
+.slot-card.selected  { background: #4F46E5; color: #fff; border-color: #4F46E5; }
+
+.booking-confirm {
+  background: #fff;
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  padding: 18px 22px;
+  display: none;
+}
+.booking-confirm.show { display: block; }
+.booking-confirm h3   { font-size: 15px; font-weight: 500; margin-bottom: 8px; }
+.booking-confirm p    { font-size: 14px; color: #374151; margin-bottom: 12px; }
